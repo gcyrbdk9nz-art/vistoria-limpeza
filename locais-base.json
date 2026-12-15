@@ -1,0 +1,371 @@
+{
+"versao": "ficticio-2026-12-15b",
+"colunas": [
+"Código",
+"Local",
+"Área",
+"Gênero"
+],
+"linhas": [
+[
+"BH-001",
+"Banheiro - Escritório central - térreo",
+"Administrativo",
+"Masculino"
+],
+[
+"BH-002",
+"Banheiro - Escritório central - térreo",
+"Administrativo",
+"Feminino"
+],
+[
+"BH-003",
+"Banheiro - Escritório central - 1º andar",
+"Administrativo",
+"Masculino"
+],
+[
+"BH-004",
+"Banheiro - Escritório central - 1º andar",
+"Administrativo",
+"Feminino"
+],
+[
+"BH-005",
+"Banheiro - Escritório central - 2º andar",
+"Administrativo",
+"Masculino"
+],
+[
+"BH-006",
+"Banheiro - Escritório central - 2º andar",
+"Administrativo",
+"Feminino"
+],
+[
+"BH-007",
+"Banheiro - Recepção",
+"Administrativo",
+"Masculino"
+],
+[
+"BH-008",
+"Banheiro - Recepção",
+"Administrativo",
+"Feminino"
+],
+[
+"BH-009",
+"Banheiro - Centro de treinamento",
+"Administrativo",
+"Masculino"
+],
+[
+"BH-010",
+"Banheiro - Centro de treinamento",
+"Administrativo",
+"Feminino"
+],
+[
+"BH-011",
+"Banheiro - Refeitório principal",
+"Refeitório",
+"Masculino"
+],
+[
+"BH-012",
+"Banheiro - Refeitório principal",
+"Refeitório",
+"Feminino"
+],
+[
+"BH-013",
+"Banheiro - Refeitório anexo",
+"Refeitório",
+"Masculino"
+],
+[
+"BH-014",
+"Banheiro - Refeitório anexo",
+"Refeitório",
+"Feminino"
+],
+[
+"BH-015",
+"Banheiro - Vestiário turno A",
+"Vestiários",
+"Masculino"
+],
+[
+"BH-016",
+"Banheiro - Vestiário turno A",
+"Vestiários",
+"Feminino"
+],
+[
+"BH-017",
+"Banheiro - Vestiário turno B",
+"Vestiários",
+"Masculino"
+],
+[
+"BH-018",
+"Banheiro - Vestiário turno B",
+"Vestiários",
+"Feminino"
+],
+[
+"BH-019",
+"Banheiro - Vestiário terceiros",
+"Vestiários",
+"Masculino"
+],
+[
+"BH-020",
+"Banheiro - Vestiário terceiros",
+"Vestiários",
+"Feminino"
+],
+[
+"BH-021",
+"Banheiro - Oficina mecânica",
+"Oficinas",
+"Masculino"
+],
+[
+"BH-022",
+"Banheiro - Oficina mecânica",
+"Oficinas",
+"Feminino"
+],
+[
+"BH-023",
+"Banheiro - Oficina elétrica",
+"Oficinas",
+"Masculino"
+],
+[
+"BH-024",
+"Banheiro - Oficina elétrica",
+"Oficinas",
+"Feminino"
+],
+[
+"BH-025",
+"Banheiro - Almoxarifado",
+"Oficinas",
+"Masculino"
+],
+[
+"BH-026",
+"Banheiro - Almoxarifado",
+"Oficinas",
+"Feminino"
+],
+[
+"BH-027",
+"Banheiro - Galpão de manutenção",
+"Oficinas",
+"Masculino"
+],
+[
+"BH-028",
+"Banheiro - Galpão de manutenção",
+"Oficinas",
+"Feminino"
+],
+[
+"BH-029",
+"Banheiro - Portaria 1",
+"Portarias",
+"Unissex"
+],
+[
+"BH-030",
+"Banheiro - Portaria 2",
+"Portarias",
+"Unissex"
+],
+[
+"BH-031",
+"Banheiro - Portaria 3",
+"Portarias",
+"Unissex"
+],
+[
+"BH-032",
+"Banheiro - Ambulatório",
+"Ambulatório",
+"Masculino"
+],
+[
+"BH-033",
+"Banheiro - Ambulatório",
+"Ambulatório",
+"Feminino"
+],
+[
+"BH-034",
+"Banheiro - Laboratório",
+"Laboratório",
+"Masculino"
+],
+[
+"BH-035",
+"Banheiro - Laboratório",
+"Laboratório",
+"Feminino"
+],
+[
+"BH-036",
+"Banheiro PCD - bloco 1",
+"Administrativo",
+"Unissex"
+],
+[
+"BH-037",
+"Banheiro PCD - bloco 2",
+"Administrativo",
+"Unissex"
+],
+[
+"BH-038",
+"Banheiro PCD - bloco 3",
+"Administrativo",
+"Unissex"
+],
+[
+"BH-039",
+"Banheiro PCD - bloco 4",
+"Administrativo",
+"Unissex"
+],
+[
+"BH-040",
+"Banheiro PCD - bloco 5",
+"Administrativo",
+"Unissex"
+],
+[
+"SL-001",
+"Sala de reunião 1",
+"Administrativo",
+""
+],
+[
+"SL-002",
+"Sala de reunião 2",
+"Administrativo",
+""
+],
+[
+"SL-003",
+"Sala de reunião 3",
+"Administrativo",
+""
+],
+[
+"SL-004",
+"Sala da gerência",
+"Administrativo",
+""
+],
+[
+"SL-005",
+"Sala RH",
+"Administrativo",
+""
+],
+[
+"SL-006",
+"Sala financeiro",
+"Administrativo",
+""
+],
+[
+"SL-007",
+"Copa - térreo",
+"Administrativo",
+""
+],
+[
+"SL-008",
+"Copa - 1º andar",
+"Administrativo",
+""
+],
+[
+"SL-009",
+"Auditório",
+"Administrativo",
+""
+],
+[
+"SL-010",
+"Sala de treinamento A",
+"Centro de treinamento",
+""
+],
+[
+"SL-011",
+"Sala de treinamento B",
+"Centro de treinamento",
+""
+],
+[
+"SL-012",
+"Sala de informática",
+"Centro de treinamento",
+""
+],
+[
+"SL-013",
+"Sala de controle",
+"Oficinas",
+""
+],
+[
+"SL-014",
+"Sala de supervisão",
+"Oficinas",
+""
+],
+[
+"SL-015",
+"Sala de ferramentas",
+"Oficinas",
+""
+],
+[
+"SL-016",
+"Sala de descanso",
+"Refeitório",
+""
+],
+[
+"SL-017",
+"Sala de vigilância",
+"Portarias",
+""
+],
+[
+"SL-018",
+"Sala de espera",
+"Ambulatório",
+""
+],
+[
+"SL-019",
+"Consultório",
+"Ambulatório",
+""
+],
+[
+"SL-020",
+"Sala de análises",
+"Laboratório",
+""
+]
+]
+}
