@@ -1,5 +1,5 @@
-// Limpeza em dia — funciona sem internet. Aumente VERSION a cada versão nova.
-const VERSION = "limpeza-v1";
+// Limpeza predial — funciona sem internet. Aumente VERSION a cada versão nova.
+const VERSION = "limpeza-v2";
 const CORE = [
   "./", "index.html", "manifest.webmanifest", "locais-base.json",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",

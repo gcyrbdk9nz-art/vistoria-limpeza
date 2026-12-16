@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0a0d12">
-<title>Limpeza em dia</title>
+<title>Limpeza predial</title>
 <meta name="description" content="Vistoria de limpeza com foto, data, hora, local e GPS gravados na imagem. Funciona sem internet.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Limpeza em dia">
+<meta name="apple-mobile-web-app-title" content="Limpeza predial">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
@@ -136,7 +136,7 @@ header h1{font-size:1.7rem}
 </head><body>
 <div class="wrap">
   <header>
-    <div><div class="kicker">Vistoria de limpeza</div><h1>Limpeza <span class="uai">em dia</span></h1></div>
+    <div><div class="kicker">Vistoria de limpeza</div><h1>Limpeza <span class="uai">predial</span></h1></div>
     <div class="topo-dir"><span id="rede" class="rede"></span><div class="logo" aria-hidden="true"></div></div>
   </header>
 
@@ -383,7 +383,7 @@ const EXIF={
     const d=new Date(f.ts),dt=`${d.getFullYear()}:${pad(d.getMonth()+1)}:${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`;
     const dms=v=>{v=Math.abs(v);const g=Math.floor(v),mf=(v-g)*60,m=Math.floor(mf),s=Math.round((mf-m)*60*10000);return R([[g,1],[m,1],[s,10000]])};
     const desc=[localTxt(f),f.resp,f.ativ,f.sit,f.siasso?"SIASSO "+(f.siasso.n||"")+" "+(f.siasso.relato||""):"",f.end?f.end.completo:"",f.obs||""].filter(Boolean).join(" | ");
-    const ifd0=[[0x010E,A(desc||"Vistoria de limpeza")],[0x0131,A("Limpeza em dia")],[0x0132,A(dt)],[0x8769,null],[0x8825,null]];
+    const ifd0=[[0x010E,A(desc||"Vistoria de limpeza")],[0x0131,A("Limpeza predial")],[0x0132,A(dt)],[0x8769,null],[0x8825,null]];
     const exif=[[0x9003,A(dt)],[0x9011,A(tzOff(d))]];
     let gps=null;
     if(f.lat!=null){gps=[[0x0000,B([2,3,0,0])],[0x0001,A(f.lat<0?"S":"N")],[0x0002,dms(f.lat)],[0x0003,A(f.lon<0?"W":"E")],[0x0004,dms(f.lon)]];
@@ -636,7 +636,7 @@ $("whats").onclick=async()=>{$("dlMsg").hidden=true;$("envFeito").hidden=true;co
   const b=$("whats"),old=b.textContent;b.disabled=true;b.textContent="Preparando…";
   try{const z=await montarZip(l),nome=nomeArq(l,"zip"),file=new File([z.data],nome,{type:"application/zip"});
     const ds=l.map(f=>new Date(f.ts)).sort((a,b)=>a-b),d1=fmtDH(ds[0]).slice(0,10),d2=fmtDH(ds[ds.length-1]).slice(0,10);
-    const texto=`Vistoria de limpeza ${d1===d2?d1:d1+" a "+d2} - ${l.length} foto${l.length===1?"":"s"} - ${limpaTxt($("rNome").value)}`;
+    const texto=`Limpeza predial - vistoria ${d1===d2?d1:d1+" a "+d2} - ${l.length} foto${l.length===1?"":"s"} - ${limpaTxt($("rNome").value)}`;
     envio={l};
     if(navigator.canShare&&navigator.canShare({files:[file]})){
       try{await navigator.share({files:[file],text:texto});$("envFeito").hidden=false}catch(e){if(!e||e.name!=="AbortError")showDl("Não consegui abrir o compartilhar. Use “Planilha + fotos (.zip)” e anexe no WhatsApp.",true)}}
