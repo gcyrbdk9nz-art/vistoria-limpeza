@@ -1,6 +1,6 @@
 {
-  "name": "Limpeza em dia",
-  "short_name": "Limpeza em dia",
+  "name": "Limpeza predial",
+  "short_name": "Limpeza predial",
   "description": "Vistoria de limpeza com foto, data, hora, local e GPS. Funciona sem internet.",
   "lang": "pt-BR",
   "id": "./",

@@ -1,4 +1,4 @@
-# Limpeza em dia (nome provisório)
+# Limpeza predial
 
 Vistoria de limpeza (banheiros e salas): foto com data, hora, local, nome, GPS e endereço gravados na imagem.
 Funciona sem internet; envia planilha + fotos (.zip) pelo WhatsApp.
