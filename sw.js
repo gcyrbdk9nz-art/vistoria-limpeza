@@ -1,7 +1,7 @@
 // Limpeza predial — funciona sem internet. Aumente VERSION a cada versão nova.
-const VERSION = "limpeza-v2";
+const VERSION = "limpeza-v3-camera";
 const CORE = [
-  "./", "index.html", "manifest.webmanifest", "locais-base.json",
+  "./", "index.html", "manifest.webmanifest", "qualidade.js", "locais-base.json",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
   "fonts/plus-jakarta-sans-latin-400-normal.woff2", "fonts/plus-jakarta-sans-latin-600-normal.woff2",
   "fonts/plus-jakarta-sans-latin-700-normal.woff2", "fonts/plus-jakarta-sans-latin-800-normal.woff2"
