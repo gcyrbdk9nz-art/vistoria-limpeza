@@ -250,6 +250,7 @@ header h1{font-size:1.7rem}
   </div>
 </dialog>
 
+<script src="qualidade.js"></script>
 <script>
 "use strict";
 const $=id=>document.getElementById(id);
@@ -540,7 +541,9 @@ $("ultObs").addEventListener("change",async()=>{const f=fotos.find(x=>x.id===ult
 $("ultApagar").onclick=async()=>{if(!ultimaId||!confirm("Apagar esta foto?"))return;await apagarFoto(ultimaId);$("ultima").hidden=true;ultimaId=null};
 async function apagarFoto(id){await DB.del("fotos",id);await DB.delBlob(id);await DB.delBlob(id+"o");fotos=fotos.filter(f=>f.id!==id);render();toast("Foto apagada")}
 for(const id of ["camBtn","galBtn","fab"])$(id).addEventListener("pointerdown",()=>GPS.ligar());
-$("cam").addEventListener("change",async e=>{const f=e.target.files&&e.target.files[0];e.target.value="";if(f)await processar(f,false)});
+$("cam").addEventListener("change",async e=>{const f=e.target.files&&e.target.files[0];e.target.value="";if(!f)return;
+  if(window.QualFoto&&!(await QualFoto.checar(f,{refazer:()=>$("cam").click()})))return;
+  await processar(f,false)});
 $("gal").addEventListener("change",async e=>{const fs=[...(e.target.files||[])];e.target.value="";for(const f of fs)await processar(f,true)});
 
 /* Endereço pendente: preenche sozinho quando a internet volta */
