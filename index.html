@@ -210,12 +210,17 @@ header h1{font-size:1.7rem}
   </section>
 
   <details>
+    <summary>Backup: guardar ou restaurar minhas fotos</summary>
+    <div id="backup"></div>
+  </details>
+
+  <details>
     <summary>Como funciona</summary>
     <ul>
       <li>Cada foto sai com data, hora, local, nome, coordenadas e endereço gravados na imagem.</li>
       <li><b>Sem internet</b>: tudo fica salvo no celular. O endereço é preenchido sozinho quando a internet voltar. Data, hora e GPS não precisam de internet.</li>
       <li><b>Enviar pelo WhatsApp</b> manda um .zip com a planilha e as fotos. A Silvânia abre no painel do computador.</li>
-      <li>As fotos ficam só neste celular até serem enviadas. Se apagar os dados do navegador, elas se perdem.</li>
+      <li>As fotos ficam só neste celular até serem enviadas. Se apagar os dados do navegador, elas se perdem: faça um <b>backup</b> de tempos em tempos (logo acima).</li>
       <li>iPhone: Safari → Compartilhar → <b>Adicionar à Tela de Início</b>. Android: Chrome → ⋮ → <b>Instalar app</b>.</li>
     </ul>
   </details>
@@ -251,6 +256,7 @@ header h1{font-size:1.7rem}
 </dialog>
 
 <script src="qualidade.js"></script>
+<script src="backup.js"></script>
 <script>
 "use strict";
 const $=id=>document.getElementById(id);
@@ -663,6 +669,11 @@ window.__t={EXIF,buildXlsx,zip,GPS,DB,processar,selecionar,get fotos(){return fo
 (async()=>{try{await carregar()}catch(e){console.error(e);toast("Não consegui abrir os dados do aparelho")}
   {const v=lsGet("filtro");if(v)$("filtro").value=v}
   montarAreas();selecionar(lsGet("local"));render();gpsUI();redeUI();resolverPendentes(false);carregarBase()})();
+/* Backup completo (backup.js) */
+Backup.montar({onde:"backup",app:"Limpeza predial",banco:"limpeza-em-dia",tabelas:["locais","fotos","blobs"],fotos:"blobs",ajustes:["campo_rNome"],
+  contar:[["fotos",["foto","fotos"]],["locais",["local da lista","locais da lista"]]],
+  // a lista de locais já vem com o app: do backup entram só os cadastrados no celular
+  mesmoRegistro(falta){falta.locais=falta.locais.filter(([,l])=>!l.base)}});
 if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost"))window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js",{scope:"./"}).catch(e=>console.warn(e)));
 </script>
 </body>
